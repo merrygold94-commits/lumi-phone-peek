@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "name": "Phone Peek (Lumiverse)",
+  "identifier": "phone_peek_lumiverse",
+  "author": "Ported from Marinara",
+  "description": "현재 채팅방의 최근 대화와 캐릭터 설정을 읽어 휴대폰을 몰래 열어보는 루미버스 확장 (OpenRouter 연동)",
+  "permissions": [],
+  "entry_frontend": "index.js"
+}
